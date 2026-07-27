@@ -1,0 +1,16 @@
+{
+  "name": "Книга рецептов — Никита Игошев",
+  "short_name": "Книга рецептов",
+  "description": "Руководство по вкусному похудению: 109 рецептов с КБЖУ, чек-листом ингредиентов и шагами приготовления",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B211C",
+  "theme_color": "#1B211C",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
